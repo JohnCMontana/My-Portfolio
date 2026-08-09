@@ -47,7 +47,7 @@ const Contact = ({ isOpen, onClose, email }) => {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 20 }}
             transition={{ type: "spring", duration: 0.5 }}
-            className="w-full max-w-2xl rounded-2xl border border-[#212121] bg-bg/95 p-6 md:p-10 text-left shadow-[0_20px_60px_rgba(0,0,0,0.6)] backdrop-blur-md overflow-y-auto max-h-[90vh]"
+            className="w-full max-w-2xl rounded-2xl border border-[#2a2a2a] bg-bg/95 p-6 md:p-10 text-left shadow-[0_20px_60px_rgba(0,0,0,0.6)] backdrop-blur-md overflow-y-auto max-h-[90vh]"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="flex flex-col md:flex-row items-start justify-between gap-6 mb-8">
@@ -66,7 +66,7 @@ const Contact = ({ isOpen, onClose, email }) => {
                     transition={{ delay: 0.2 }}
                     className="text-lg md:text-xl font-bold text-white tracking-tight"
                   >
-                    Let's work together 🚀
+                    Say Hello 👋
                   </motion.div>
                   <motion.div 
                     initial={{ opacity: 0, x: -10 }}
@@ -78,13 +78,6 @@ const Contact = ({ isOpen, onClose, email }) => {
                   </motion.div>
                 </div>
               </div>
-              <button
-                type="button"
-                onClick={onClose}
-                className="absolute top-4 right-4 md:static rounded-full p-2 text-white/40 hover:bg-white/5 hover:text-white transition-colors"
-              >
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-              </button>
             </div>
 
             <form ref={form} onSubmit={sendEmail} className="space-y-4 md:space-y-5">
@@ -100,7 +93,7 @@ const Contact = ({ isOpen, onClose, email }) => {
                     name="user_name"
                     id="user_name"
                     className="w-full rounded-[10px] border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/20 focus:border-white/30 focus:outline-none focus:ring-0 transition-all duration-300 focus:bg-white/10"
-                    placeholder="John Doe"
+                    placeholder="Jane Doe"
                     required
                   />
                 </motion.div>
@@ -110,13 +103,15 @@ const Contact = ({ isOpen, onClose, email }) => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.5 }}
                 >
-                  <label htmlFor="user_email" className="block text-xs font-medium text-white/60 mb-2 uppercase tracking-wider">Email Address</label>
+                  <label htmlFor="user_email" className="block text-xs font-medium text-white/60 mb-2 uppercase tracking-wider">
+                  Email Address
+                  </label>
                   <input
                     type="email"
                     name="user_email"
                     id="user_email"
                     className="w-full rounded-[10px] border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/20 focus:border-white/30 focus:outline-none focus:ring-0 transition-all duration-300 focus:bg-white/10"
-                    placeholder="john@example.com"
+                    placeholder="jane@example.com"
                     required
                   />
                 </motion.div>
@@ -133,7 +128,7 @@ const Contact = ({ isOpen, onClose, email }) => {
                   id="message"
                   rows={6}
                   className="w-full rounded-[10px] border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/20 focus:border-white/30 focus:outline-none focus:ring-0 resize-none transition-all duration-300 focus:bg-white/10"
-                  placeholder="Tell me about your project..."
+                  placeholder="What's on your mind?"
                   required
                 />
               </motion.div>

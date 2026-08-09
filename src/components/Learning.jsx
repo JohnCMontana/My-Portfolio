@@ -48,7 +48,7 @@ const Learning = () => {
 
   return (
     <Section id="learning" title="Beyond Code">
-      <div className="relative mx-auto max-w-2xl overflow-hidden rounded-2xl bg-bg/50 backdrop-blur-md min-h-[420px] md:h-[400px]">
+      <div className="relative mx-auto max-w-2xl overflow-hidden rounded-2xl border border-[#2a2a2a] bg-bg/50 backdrop-blur-md min-h-[420px] md:h-[400px]">
         <AnimatePresence mode="popLayout">
           <motion.div
             key={index}
@@ -59,7 +59,7 @@ const Learning = () => {
             className="absolute inset-0 flex flex-col"
           >
             {/* Visual Area */}
-            <div className="relative h-40 w-full overflow-hidden border-b border-[#212121] group">
+            <div className="relative h-40 w-full overflow-hidden border-b border-[#2a2a2a] group">
               <div 
                 className="absolute inset-0 opacity-20 transition-opacity duration-500" 
                 style={{ 

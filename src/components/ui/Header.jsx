@@ -1,7 +1,7 @@
 import { CursorProvider, Cursor, CursorFollow } from './Cursor'
 
 const Header = ({ title, children, className = '', hideTitle = false }) => (
-  <section className={`rounded-xl border border-[#212121] bg-transparent px-4 md:px-8 py-2 md:py-3 ${className}`}>
+  <section className={`rounded-xl border border-[#2a2a2a] bg-transparent px-4 md:px-8 py-2 md:py-3 ${className}`}>
     <CursorProvider>
       <Cursor />
       {title && <CursorFollow>{title}</CursorFollow>}
