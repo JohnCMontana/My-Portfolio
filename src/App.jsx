@@ -29,7 +29,6 @@ function App() {
 
         <div className="mt-6 grid gap-6 md:grid-cols-2">
           <div className="flex flex-col gap-6">
-            <Skills />
             <TechStack />
           </div>
           <Certifications />

@@ -43,12 +43,13 @@ const Hero = () => {
 
         <div className="my-8 space-y-3 text-left">
 
-          <div className="flex flex-wrap justify-between items-center gap-3 mt-4">
-            <div className="flex flex-wrap justify-start items-center gap-3">
-              <GlowButton onClick={() => setIsContactOpen(true)}>Get in touch</GlowButton>
-              <Button href="/JohnClydeMontaña-SOCAnalyst-en.pdf" target="_blank">View CV</Button>
-            </div>
-            {/* #region debug-point 5:layout-metrics */}
+          <div className="flex flex-wrap items-center justify-start gap-3 mt-4">
+            <GlowButton onClick={() => setIsContactOpen(true)}>Get in touch</GlowButton>
+            <Button href="/JohnClydeMontaña-SOCAnalyst-en.pdf" target="_blank">View CV</Button>
+            {/*
+              DapButton temporarily disabled — will re-enable later.
+              Re-enable by uncommenting the block below (and revert this row back to justify-between + gap).
+              #region debug-point 5:layout-metrics
             <div
               ref={(el) => {
                 if (el && !window.__dapLayoutReported) {
@@ -85,7 +86,8 @@ const Hero = () => {
             >
               <DapButton />
             </div>
-            {/* #endregion */}
+            #endregion
+            */}
           </div>
         </div>
 
@@ -96,11 +98,11 @@ const Hero = () => {
         <hr className="my-6 border-[#212121]" />
 
         <p className="max-w-2xl text-start text-sm leading-relaxed text-white/80">
-          I’m a Junior SOC Analyst at Akuda Ciberseguridad and an eJPT-certified professional
-          focused on defensive operations, alert monitoring, and incident response across SIEM, NDR, and EDR environments.          
+          I studied software development before switching to cybersecurity, and I now work full-time 
+          as a SOC Analyst at Akuda Ciberseguridad with an eJPT certification.     
           <br /><br />
-          I manage tools like Wazuh, Lumu, and WatchGuard—tuning rulesets, deploying agents, and analyzing incoming threats. 
-          y leveraging AI to streamline my workflow and alert pipelines, I deliver clear, actionable analysis to ensure resilient enterprise defenses.
+          I monitor real-time threats and handle incident response across SIEM, NDR, and EDR platforms
+          like Wazuh, Lumu, and WatchGuard. Right now, I'm also training in OSINT and Digital Investigations.
         </p>
       </div>
     </Section>
