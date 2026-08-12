@@ -4,34 +4,34 @@ import { HiCommandLine, HiCloud, HiShieldCheck } from 'react-icons/hi2'
 
 const experiences = [
   {
-    title: 'IT Support Intern',
+    title: 'IT Support',
     company: 'Grupo Inmark',
     period: '2024',
-    description: 'IT support, helpdesk operations, device provisioning & technical documentation.',
+    description: 'IT support intern, helpdesk operations, device provisioning & technical documentation.',
     icon: HiCommandLine,
-    color: 'text-emerald-400',
-    bg: 'bg-emerald-400/5',
-    border: 'border-emerald-400/10'
+    color: 'text-orange-400',
+    bg: 'bg-orange-400/5',
+    border: 'border-orange-400/10'
   },
   {
-    title: 'AWS Cloud Training',
-    company: 'Self-Paced',
-    period: '2025',
-    description: 'Certification-focused training on core cloud concepts, services & architecture using interactive labs.',
-    icon: HiCloud,
-    color: 'text-amber-400',
-    bg: 'bg-amber-400/5',
-    border: 'border-amber-400/10'
-  },
-  {
-    title: 'SOC Analyst Intern',
-    company: 'MCS Spain',
-    period: 'Present',
+    title: 'SOC Analyst',
+    company: 'Akuda Ciberseguridad',
+    period: '2026 - Present',
     description: 'Hands-on experience in security monitoring, incident detection, and threat analysis.',
     icon: HiShieldCheck,
-    color: 'text-purple-400',
-    bg: 'bg-purple-400/5',
-    border: 'border-purple-400/10'
+    color: 'text-blue-400',
+    bg: 'bg-blue-400/5',
+    border: 'border-blue-400/10'
+  },
+  {
+    title: 'Cyber Intelligence Training',
+    company: 'ADDPOL - UNED Málaga',
+    period: '2026 - Present',
+    description: 'Hands-on experience in security monitoring, incident detection, and threat analysis.',
+    icon: HiShieldCheck,
+    color: 'text-green-400',
+    bg: 'bg-green-400/5',
+    border: 'border-green-400/10'
   }
 ]
 
@@ -54,8 +54,8 @@ const Experience = () => {
             </div>
             
             <h3 className="text-sm font-semibold text-white/90 mb-1">{exp.title}</h3>
-            <p className="text-[11px] font-medium text-white/40 mb-3">{exp.company}</p>
-            <p className="text-[11px] leading-relaxed text-white/60">
+            <p className="text-[13px] font-medium text-white/40 mb-3">{exp.company}</p>
+            <p className="text-[12px] leading-relaxed text-white/60">
               {exp.description}
             </p>
           </div>

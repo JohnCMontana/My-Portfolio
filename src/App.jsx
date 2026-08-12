@@ -9,6 +9,7 @@ import Learning from './components/Learning'
 import Experience from './components/Experience'
 import Navbar from './components/Navbar'
 import BackgroundGlows from './components/ui/BackgroundGlows'
+import { HiMapPin } from 'react-icons/hi2'
 
 function App() {
   return (
@@ -17,7 +18,10 @@ function App() {
       <div className="mx-auto max-w-4xl px-3 md:px-4 py-2 md:py-4">
         <Header className="mb-6" title="Location & Status" hideTitle={true}>
           <div className="flex items-center justify-between text-xs text-white">
-            <span>Madrid, Spain</span>
+            <span className="inline-flex items-center gap-1.5">
+              <HiMapPin className="size-3.5 text-white/60" />
+              Madrid, Spain
+            </span>
             <span className="inline-flex items-center gap-2">
             <span className="size-2 rounded-full bg-green-500 animate-pulse" />
               Available for work
@@ -27,11 +31,13 @@ function App() {
         
         <Hero />
 
-        <div className="mt-6 grid gap-6 md:grid-cols-2">
-          <div className="flex flex-col gap-6">
+        <div className="mt-6 grid gap-6 items-stretch md:grid-cols-2">
+          <div className="flex h-full">
             <TechStack />
           </div>
-          <Certifications />
+          <div className="flex h-full">
+            <Certifications />
+          </div>
         </div>
 
         <div className="mt-6">

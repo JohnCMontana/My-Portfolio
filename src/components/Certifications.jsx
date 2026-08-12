@@ -33,7 +33,7 @@ const CertArtwork = ({ src }) => (
 
 const CertCard = ({ cert }) => {
   return (
-    <div className="group relative flex items-stretch gap-3 rounded-xl border border-[#2a2a2a] bg-bg/50 backdrop-blur-sm p-4 hover:bg-white/[0.04] transition-all duration-300">
+    <div className="group relative flex items-stretch gap-5 rounded-xl border border-[#2a2a2a] bg-bg/50 backdrop-blur-sm p-4 hover:bg-white/[0.04] transition-all duration-300">
       <div className="h-20 w-20 shrink-0 md:h-24 md:w-24">
         <CertArtwork src={cert.image} />
       </div>
@@ -44,7 +44,7 @@ const CertCard = ({ cert }) => {
             {cert.title}
           </h3>
           {cert.subtitle && (
-            <p className="text-[11px] font-medium text-white/90 break-words">
+            <p className="text-[13px] font-light text-white/90 break-words">
               {cert.subtitle}
             </p>
           )}
@@ -74,10 +74,12 @@ const CertCard = ({ cert }) => {
 
 const Certifications = () => {
   return (
-    <Section id="certs" title="Certifications & Training">
-      <div className="flex flex-col gap-4">
+    <Section id="certs" title="Certifications & Training" className="h-full flex flex-col">
+      <div className="flex flex-1 min-h-0 flex-col gap-4 overflow-y-auto pr-1">
         {certifications.map((cert) => (
-          <CertCard key={cert.title} cert={cert} />
+          <div key={cert.title} className="shrink-0">
+            <CertCard cert={cert} />
+          </div>
         ))}
       </div>
     </Section>
